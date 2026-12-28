@@ -1,13 +1,13 @@
-![이거 있으면 좋겠는데? 그래서 직접 만듭니다](assets/banner.png)
+![이거 있으면 좋겠는데? 그래서 만듭니다](assets/banner.png)
 
-# 안녕하세요, 개발자 김기정입니다
+# 개발자 김기정입니다
 
-생활하고 일하면서 필요하다고 느낀 것을 직접 만들어 씁니다.
+생활하고 일하면서 필요하다고 느낀 것을 AI와 함께 만들어 씁니다.
 React로 화면을, Spring Boot와 Express로 서버를 만들어 왔고, 요즘은 Python으로 작은 도구도 만듭니다.
 
-포트폴리오: https://the-factman.github.io/kkj-portfolio/
+[포트폴리오 보기 ↗](https://the-factman.github.io/kkj-portfolio/)
 
-## 직접 만든 것
+## 개인 프로젝트
 
 <table>
 <tr>
@@ -26,7 +26,7 @@ React로 화면을, Spring Boot와 Express로 서버를 만들어 왔고, 요즘
 <table>
 <tr>
 <td width="423" valign="top"><a href="https://github.com/The-FactMan/trip-check"><img src="assets/note-trip.png" width="56" alt=""></a><br>"여행 갈 때 뭐 챙기지?"<br><b><a href="https://github.com/The-FactMan/trip-check">여행 체크리스트</a></b><br>여행지·계절·기간을 고르면 챙길 물건 목록을 만들어 주는 페이지<br><code>HTML</code> <code>CSS</code> <code>JavaScript</code><br><a href="https://the-factman.github.io/trip-check/">사이트 열기 ↗</a></td>
-<td width="423" valign="top"><a href="https://github.com/The-FactMan/news-beginner"><img src="assets/note-news.png" width="56" alt=""></a><br>"오늘 뉴스 뭐였지?"<br><b><a href="https://github.com/The-FactMan/news-beginner">오늘의 쉬운 뉴스</a></b><br>오늘 꼭 알 뉴스 3가지와 어려운 단어 풀이를 한 화면에<br><code>Python</code></td>
+<td width="423" valign="top"><a href="https://github.com/The-FactMan/news-beginner"><img src="assets/note-news.png" width="56" alt=""></a><br>"오늘 뉴스 뭐였지?"<br><b><a href="https://github.com/The-FactMan/news-beginner">오늘의 쉬운 뉴스</a></b><br>꼭 알아야 할 뉴스 3가지와 어려운 단어 풀이를 보여 주는 페이지<br><code>Python</code></td>
 </tr>
 <tr>
 <td width="423" valign="top"><a href="https://gurumi.io.kr/"><img src="assets/note-photo.png" width="56" alt=""></a><br>"구름이 보고 싶다"<br><b><a href="https://gurumi.io.kr/">구름이 기록</a></b><br>무지개다리를 건넌 구름이의 사진과 영상을 모아 둔 일기 사이트<br><code>React</code> <code>Vite</code> <code>Tailwind&nbsp;CSS</code></td>
@@ -35,7 +35,7 @@ React로 화면을, Spring Boot와 Express로 서버를 만들어 왔고, 요즘
 </table>
 </details>
 
-## 팀으로 만든 것
+## 팀 프로젝트
 
 <table>
 <tr>
@@ -44,7 +44,7 @@ React로 화면을, Spring Boot와 Express로 서버를 만들어 왔고, 요즘
 </tr>
 </table>
 
-## 써 본 기술
+## 기술 스택
 
 <table>
 <tr>
