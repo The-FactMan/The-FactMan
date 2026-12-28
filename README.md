@@ -9,22 +9,36 @@ React로 화면을, Spring Boot와 Express로 서버를 만들어 왔고, 요즘
 
 ## 직접 만든 것
 
-| 이런 생각이 들어서 만들었습니다 |
-|---|
-| "AI 얼마나 썼지?"<br>**[AI Usage Widget](https://github.com/The-FactMan/ai-usage-widget)** ([다운로드](https://github.com/The-FactMan/ai-usage-widget/releases/latest))<br>Claude·Codex 사용량 한도를 작업표시줄 위 작은 창과 트레이에 보여 주는 Windows 위젯 (macOS는 시험판)<br><sub>Python, GitHub Actions</sub> |
-| "오늘 뉴스 뭐였지?"<br>**[오늘의 쉬운 뉴스](https://github.com/The-FactMan/news-beginner)**<br>오늘 꼭 알 뉴스 3가지와 어려운 단어 풀이를 한 화면에<br><sub>Python</sub> |
-| "이 은행 용어 뭐지?"<br>**[저축은행 업무 위키](https://github.com/The-FactMan/banking-wiki)** ([사이트](https://banking-wiki.easy-finance.workers.dev))<br>은행 일을 처음 접하는 개발자를 위한 업무 흐름과 용어 사전<br><sub>Astro, Starlight</sub> |
-| "여행 갈 때 뭐 챙기지?"<br>**[여행 체크리스트](https://github.com/The-FactMan/trip-check)** ([사이트](https://the-factman.github.io/trip-check/))<br>여행지·계절·기간을 고르면 챙길 물건 목록을 만들어 주는 페이지<br><sub>HTML, CSS, JavaScript</sub> |
-| "이 키 누가 쓰고 있지?"<br>**[Key Manager](https://github.com/The-FactMan/KeyManager)**<br>라이선스 키의 등록·배정·이력을 관리하는 웹 도구<br><sub>React, Express, PostgreSQL</sub> |
-| "구름이 보고 싶다"<br>**[구름이 기록](https://gurumi.io.kr/)**<br>무지개다리를 건넌 구름이의 사진과 영상을 모아 둔 일기 사이트<br><sub>React, Vite, Tailwind CSS</sub> |
+<table>
+<tr>
+<td width="423" valign="top"><a href="https://github.com/The-FactMan/ai-usage-widget"><img src="assets/note-widget.png" width="56" alt=""></a><br>"AI 얼마나 썼지?"<br><b><a href="https://github.com/The-FactMan/ai-usage-widget">AI Usage Widget</a></b> (<a href="https://github.com/The-FactMan/ai-usage-widget/releases/latest">다운로드</a>)<br>Claude·Codex 사용량 한도를 작업표시줄 위 작은 창과 트레이에 보여 주는 Windows 위젯 (macOS는 시험판)<br><sub>Python, GitHub Actions</sub></td>
+<td width="423" valign="top"><a href="https://github.com/The-FactMan/news-beginner"><img src="assets/note-news.png" width="56" alt=""></a><br>"오늘 뉴스 뭐였지?"<br><b><a href="https://github.com/The-FactMan/news-beginner">오늘의 쉬운 뉴스</a></b><br>오늘 꼭 알 뉴스 3가지와 어려운 단어 풀이를 한 화면에<br><sub>Python</sub></td>
+</tr>
+<tr>
+<td width="423" valign="top"><a href="https://github.com/The-FactMan/banking-wiki"><img src="assets/note-wiki.png" width="56" alt=""></a><br>"이 은행 용어 뭐지?"<br><b><a href="https://github.com/The-FactMan/banking-wiki">저축은행 업무 위키</a></b> (<a href="https://banking-wiki.easy-finance.workers.dev">사이트</a>)<br>은행 일을 처음 접하는 개발자를 위한 업무 흐름과 용어 사전<br><sub>Astro, Starlight</sub></td>
+<td width="423" valign="top"><a href="https://github.com/The-FactMan/trip-check"><img src="assets/note-trip.png" width="56" alt=""></a><br>"여행 갈 때 뭐 챙기지?"<br><b><a href="https://github.com/The-FactMan/trip-check">여행 체크리스트</a></b> (<a href="https://the-factman.github.io/trip-check/">사이트</a>)<br>여행지·계절·기간을 고르면 챙길 물건 목록을 만들어 주는 페이지<br><sub>HTML, CSS, JavaScript</sub></td>
+</tr>
+<tr>
+<td width="423" valign="top"><a href="https://github.com/The-FactMan/KeyManager"><img src="assets/note-key.png" width="56" alt=""></a><br>"이 키 누가 쓰고 있지?"<br><b><a href="https://github.com/The-FactMan/KeyManager">Key Manager</a></b><br>라이선스 키의 등록·배정·이력을 관리하는 웹 도구<br><sub>React, Express, PostgreSQL</sub></td>
+<td width="423" valign="top"><a href="https://gurumi.io.kr/"><img src="assets/note-photo.png" width="56" alt=""></a><br>"구름이 보고 싶다"<br><b><a href="https://gurumi.io.kr/">구름이 기록</a></b><br>무지개다리를 건넌 구름이의 사진과 영상을 모아 둔 일기 사이트<br><sub>React, Vite, Tailwind CSS</sub></td>
+</tr>
+</table>
 
 ## 팀으로 만든 것
 
-- [Clubing](https://github.com/The-FactMan/clubing-project): 취미 모임 플랫폼. 5명, 2024.08~09. React, Express, MongoDB, Socket.io
-- [BelleAnge](https://github.com/The-FactMan/Shop-Project): 반응형 쇼핑몰. 6명, 2024.03~05. React, Spring Boot, MariaDB
+<table>
+<tr>
+<td width="423" valign="top"><img src="assets/note-team.png" width="56" alt=""><br><b><a href="https://github.com/The-FactMan/clubing-project">Clubing</a></b><br>취미 모임 플랫폼<br>5명, 2024.08~09<br><sub>React, Express, MongoDB, Socket.io</sub></td>
+<td width="423" valign="top"><img src="assets/note-shop.png" width="56" alt=""><br><b><a href="https://github.com/The-FactMan/Shop-Project">BelleAnge</a></b><br>반응형 쇼핑몰<br>6명, 2024.03~05<br><sub>React, Spring Boot, MariaDB</sub></td>
+</tr>
+</table>
 
 ## 써 본 기술
 
-- 화면: React, JavaScript, TypeScript, Tailwind CSS
-- 서버: Java, Spring Boot, Node.js, Express, Python
-- DB: MySQL, MariaDB, Oracle, PostgreSQL, MongoDB
+<table>
+<tr>
+<td width="282" valign="top"><img src="assets/note-screen.png" width="56" alt=""><br><b>화면</b><br>React<br>JavaScript<br>TypeScript<br>Tailwind CSS</td>
+<td width="282" valign="top"><img src="assets/note-server.png" width="56" alt=""><br><b>서버</b><br>Java, Spring Boot<br>Node.js, Express<br>Python</td>
+<td width="282" valign="top"><img src="assets/note-database.png" width="56" alt=""><br><b>DB</b><br>MySQL, MariaDB<br>Oracle, PostgreSQL<br>MongoDB</td>
+</tr>
+</table>
