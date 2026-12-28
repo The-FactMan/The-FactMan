@@ -16,7 +16,7 @@ React로 화면을, Spring Boot와 Express로 서버를 만들어 왔고, 요즘
 </tr>
 <tr>
 <td width="423" valign="top"><a href="https://github.com/The-FactMan/banking-wiki"><img src="assets/note-wiki.png" width="56" alt=""></a><br>"이 은행 용어 뭐지?"<br><b><a href="https://github.com/The-FactMan/banking-wiki">저축은행 업무 위키</a></b><br>은행 일을 처음 접하는 개발자를 위한 업무 흐름과 용어 사전<br><code>Astro</code> <code>Starlight</code><br><a href="https://banking-wiki.easy-finance.workers.dev">사이트 열기 ↗</a></td>
-<td width="423" valign="top"><a href="https://who-am-i-sigma-puce.vercel.app"><img src="assets/note-face.png" width="56" alt=""></a><br>"나는 어떤 사람일까?"<br><b><a href="https://who-am-i-sigma-puce.vercel.app">who am i</a></b><br>질문에 답하면 16가지 성격 유형 중 나를 닮은 동물을 알려 주는 검사<br><code>Next.js</code> <code>TypeScript</code> <code>Tailwind&nbsp;CSS</code></td>
+<td width="423" valign="top"><a href="https://github.com/The-FactMan/who-am-i"><img src="assets/note-face.png" width="56" alt=""></a><br>"나는 어떤 사람일까?"<br><b><a href="https://github.com/The-FactMan/who-am-i">who am i</a></b><br>질문에 답하면 16가지 성격 유형 중 나를 닮은 동물을 알려 주는 검사<br><code>Next.js</code> <code>TypeScript</code> <code>Tailwind&nbsp;CSS</code><br><a href="https://who-am-i-sigma-puce.vercel.app">사이트 열기 ↗</a></td>
 </tr>
 </table>
 
