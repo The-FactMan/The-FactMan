@@ -37,8 +37,15 @@ React로 화면을, Spring Boot와 Express로 서버를 만들어 왔고, 요즘
 
 <table>
 <tr>
-<td width="282" valign="top"><img src="assets/note-screen.png" width="56" alt=""><br><b>화면</b><br>React<br>JavaScript<br>TypeScript<br>Tailwind CSS</td>
-<td width="282" valign="top"><img src="assets/note-server.png" width="56" alt=""><br><b>서버</b><br>Java, Spring Boot<br>Node.js, Express<br>Python</td>
-<td width="282" valign="top"><img src="assets/note-database.png" width="56" alt=""><br><b>DB</b><br>MySQL, MariaDB<br>Oracle, PostgreSQL<br>MongoDB</td>
+<td width="84" align="center"><img src="assets/note-screen.png" width="56" alt=""><br><b>화면</b></td>
+<td width="762"><code>React</code> <code>JavaScript</code> <code>TypeScript</code> <code>Tailwind&nbsp;CSS</code></td>
+</tr>
+<tr>
+<td width="84" align="center"><img src="assets/note-server.png" width="56" alt=""><br><b>서버</b></td>
+<td width="762"><code>Java</code> <code>Spring&nbsp;Boot</code> <code>Node.js</code> <code>Express</code> <code>Python</code></td>
+</tr>
+<tr>
+<td width="84" align="center"><img src="assets/note-database.png" width="56" alt=""><br><b>&nbsp;&nbsp;&nbsp;&nbsp;DB&nbsp;&nbsp;&nbsp;&nbsp;</b></td>
+<td width="762"><code>MySQL</code> <code>MariaDB</code> <code>Oracle</code> <code>PostgreSQL</code> <code>MongoDB</code></td>
 </tr>
 </table>
