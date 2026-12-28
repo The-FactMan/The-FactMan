@@ -39,8 +39,8 @@ React로 화면을, Spring Boot와 Express로 서버를 만들어 왔고, 요즘
 
 <table>
 <tr>
-<td width="423" valign="top"><b><a href="https://github.com/The-FactMan/clubing-project">Clubing</a></b><br>취미 모임 플랫폼<br>5명, 2024.08~09<br><code>React</code> <code>Express</code> <code>MongoDB</code> <code>Socket.io</code></td>
-<td width="423" valign="top"><b><a href="https://github.com/The-FactMan/Shop-Project">BelleAnge</a></b><br>반응형 쇼핑몰<br>6명, 2024.03~05<br><code>React</code> <code>Spring&nbsp;Boot</code> <code>MariaDB</code></td>
+<td width="423" valign="top"><b><a href="https://github.com/The-FactMan/clubing-project">Clubing</a></b><br>취미 모임 플랫폼<br>5명, 2024.08~09<br>역할: 실시간 채팅<br><code>React</code> <code>Express</code> <code>MongoDB</code> <code>Socket.io</code></td>
+<td width="423" valign="top"><b><a href="https://github.com/The-FactMan/Shop-Project">BelleAnge</a></b><br>반응형 쇼핑몰<br>6명, 2024.03~05<br>역할: 프로젝트 리더<br><code>React</code> <code>Spring&nbsp;Boot</code> <code>MariaDB</code></td>
 </tr>
 </table>
 
