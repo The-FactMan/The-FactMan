@@ -11,16 +11,16 @@ React로 화면을, Spring Boot와 Express로 서버를 만들어 왔고, 요즘
 
 <table>
 <tr>
-<td width="423" valign="top"><a href="https://github.com/The-FactMan/ai-usage-widget"><img src="assets/note-widget.png" width="56" alt=""></a><br>"AI 얼마나 썼지?"<br><b><a href="https://github.com/The-FactMan/ai-usage-widget">AI Usage Widget</a></b> (<a href="https://github.com/The-FactMan/ai-usage-widget/releases/latest">다운로드</a>)<br>Claude·Codex 사용량 한도를 작업표시줄 위 작은 창과 트레이에 보여 주는 Windows 위젯 (macOS는 시험판)<br><sub>Python, GitHub Actions</sub></td>
-<td width="423" valign="top"><a href="https://github.com/The-FactMan/news-beginner"><img src="assets/note-news.png" width="56" alt=""></a><br>"오늘 뉴스 뭐였지?"<br><b><a href="https://github.com/The-FactMan/news-beginner">오늘의 쉬운 뉴스</a></b><br>오늘 꼭 알 뉴스 3가지와 어려운 단어 풀이를 한 화면에<br><sub>Python</sub></td>
+<td width="423" valign="top"><a href="https://github.com/The-FactMan/ai-usage-widget"><img src="assets/note-widget.png" width="56" alt=""></a><br>"AI 얼마나 썼지?"<br><b><a href="https://github.com/The-FactMan/ai-usage-widget">AI Usage Widget</a></b><br>Claude·Codex 사용량 한도를 작업표시줄 위 작은 창과 트레이에 보여 주는 Windows 위젯 (macOS는 시험판)<br><code>Python</code> <code>GitHub&nbsp;Actions</code><br><a href="https://github.com/The-FactMan/ai-usage-widget/releases/latest">다운로드 ↓</a></td>
+<td width="423" valign="top"><a href="https://github.com/The-FactMan/news-beginner"><img src="assets/note-news.png" width="56" alt=""></a><br>"오늘 뉴스 뭐였지?"<br><b><a href="https://github.com/The-FactMan/news-beginner">오늘의 쉬운 뉴스</a></b><br>오늘 꼭 알 뉴스 3가지와 어려운 단어 풀이를 한 화면에<br><code>Python</code></td>
 </tr>
 <tr>
-<td width="423" valign="top"><a href="https://github.com/The-FactMan/banking-wiki"><img src="assets/note-wiki.png" width="56" alt=""></a><br>"이 은행 용어 뭐지?"<br><b><a href="https://github.com/The-FactMan/banking-wiki">저축은행 업무 위키</a></b> (<a href="https://banking-wiki.easy-finance.workers.dev">사이트</a>)<br>은행 일을 처음 접하는 개발자를 위한 업무 흐름과 용어 사전<br><sub>Astro, Starlight</sub></td>
-<td width="423" valign="top"><a href="https://github.com/The-FactMan/trip-check"><img src="assets/note-trip.png" width="56" alt=""></a><br>"여행 갈 때 뭐 챙기지?"<br><b><a href="https://github.com/The-FactMan/trip-check">여행 체크리스트</a></b> (<a href="https://the-factman.github.io/trip-check/">사이트</a>)<br>여행지·계절·기간을 고르면 챙길 물건 목록을 만들어 주는 페이지<br><sub>HTML, CSS, JavaScript</sub></td>
+<td width="423" valign="top"><a href="https://github.com/The-FactMan/banking-wiki"><img src="assets/note-wiki.png" width="56" alt=""></a><br>"이 은행 용어 뭐지?"<br><b><a href="https://github.com/The-FactMan/banking-wiki">저축은행 업무 위키</a></b><br>은행 일을 처음 접하는 개발자를 위한 업무 흐름과 용어 사전<br><code>Astro</code> <code>Starlight</code><br><a href="https://banking-wiki.easy-finance.workers.dev">사이트 열기 ↗</a></td>
+<td width="423" valign="top"><a href="https://github.com/The-FactMan/trip-check"><img src="assets/note-trip.png" width="56" alt=""></a><br>"여행 갈 때 뭐 챙기지?"<br><b><a href="https://github.com/The-FactMan/trip-check">여행 체크리스트</a></b><br>여행지·계절·기간을 고르면 챙길 물건 목록을 만들어 주는 페이지<br><code>HTML</code> <code>CSS</code> <code>JavaScript</code><br><a href="https://the-factman.github.io/trip-check/">사이트 열기 ↗</a></td>
 </tr>
 <tr>
-<td width="423" valign="top"><a href="https://github.com/The-FactMan/KeyManager"><img src="assets/note-key.png" width="56" alt=""></a><br>"이 키 누가 쓰고 있지?"<br><b><a href="https://github.com/The-FactMan/KeyManager">Key Manager</a></b><br>라이선스 키의 등록·배정·이력을 관리하는 웹 도구<br><sub>React, Express, PostgreSQL</sub></td>
-<td width="423" valign="top"><a href="https://gurumi.io.kr/"><img src="assets/note-photo.png" width="56" alt=""></a><br>"구름이 보고 싶다"<br><b><a href="https://gurumi.io.kr/">구름이 기록</a></b><br>무지개다리를 건넌 구름이의 사진과 영상을 모아 둔 일기 사이트<br><sub>React, Vite, Tailwind CSS</sub></td>
+<td width="423" valign="top"><a href="https://github.com/The-FactMan/KeyManager"><img src="assets/note-key.png" width="56" alt=""></a><br>"이 키 누가 쓰고 있지?"<br><b><a href="https://github.com/The-FactMan/KeyManager">Key Manager</a></b><br>라이선스 키의 등록·배정·이력을 관리하는 웹 도구<br><code>React</code> <code>Express</code> <code>PostgreSQL</code></td>
+<td width="423" valign="top"><a href="https://gurumi.io.kr/"><img src="assets/note-photo.png" width="56" alt=""></a><br>"구름이 보고 싶다"<br><b><a href="https://gurumi.io.kr/">구름이 기록</a></b><br>무지개다리를 건넌 구름이의 사진과 영상을 모아 둔 일기 사이트<br><code>React</code> <code>Vite</code> <code>Tailwind&nbsp;CSS</code></td>
 </tr>
 </table>
 
@@ -28,8 +28,8 @@ React로 화면을, Spring Boot와 Express로 서버를 만들어 왔고, 요즘
 
 <table>
 <tr>
-<td width="423" valign="top"><img src="assets/note-team.png" width="56" alt=""><br><b><a href="https://github.com/The-FactMan/clubing-project">Clubing</a></b><br>취미 모임 플랫폼<br>5명, 2024.08~09<br><sub>React, Express, MongoDB, Socket.io</sub></td>
-<td width="423" valign="top"><img src="assets/note-shop.png" width="56" alt=""><br><b><a href="https://github.com/The-FactMan/Shop-Project">BelleAnge</a></b><br>반응형 쇼핑몰<br>6명, 2024.03~05<br><sub>React, Spring Boot, MariaDB</sub></td>
+<td width="423" valign="top"><img src="assets/note-team.png" width="56" alt=""><br><b><a href="https://github.com/The-FactMan/clubing-project">Clubing</a></b><br>취미 모임 플랫폼<br>5명, 2024.08~09<br><code>React</code> <code>Express</code> <code>MongoDB</code> <code>Socket.io</code></td>
+<td width="423" valign="top"><img src="assets/note-shop.png" width="56" alt=""><br><b><a href="https://github.com/The-FactMan/Shop-Project">BelleAnge</a></b><br>반응형 쇼핑몰<br>6명, 2024.03~05<br><code>React</code> <code>Spring&nbsp;Boot</code> <code>MariaDB</code></td>
 </tr>
 </table>
 
