@@ -21,12 +21,16 @@ React로 화면을, Spring Boot와 Express로 서버를 만들어 왔고, 요즘
 </table>
 
 <details>
-<summary>더 보기 (3개)</summary>
+<summary>더 보기 (5개)</summary>
 <br>
 <table>
 <tr>
 <td width="423" valign="top"><a href="https://github.com/The-FactMan/trip-check"><img src="assets/note-trip.png" width="56" alt=""></a><br>"여행 갈 때 뭐 챙기지?"<br><b><a href="https://github.com/The-FactMan/trip-check">여행 체크리스트</a></b><br>여행지·계절·기간을 고르면 챙길 물건 목록을 만들어 주는 페이지<br><code>HTML</code> <code>CSS</code> <code>JavaScript</code><br><a href="https://the-factman.github.io/trip-check/">사이트 열기 ↗</a></td>
 <td width="423" valign="top"><a href="https://github.com/The-FactMan/news-beginner"><img src="assets/note-news.png" width="56" alt=""></a><br>"오늘 뉴스 뭐였지?"<br><b><a href="https://github.com/The-FactMan/news-beginner">오늘의 쉬운 뉴스</a></b><br>꼭 알아야 할 뉴스 3가지와 어려운 단어 풀이를 보여 주는 페이지<br><code>Python</code></td>
+</tr>
+<tr>
+<td width="423" valign="top"><a href="https://github.com/The-FactMan/SudokuGame"><img src="assets/note-sudoku.png" width="56" alt=""></a><br>"머리 좀 식힐까?"<br><b><a href="https://github.com/The-FactMan/SudokuGame">스도쿠 정원</a></b><br>스도쿠를 풀면 수채화 정원이 자라는 브라우저 게임<br><code>HTML</code> <code>CSS</code> <code>JavaScript</code><br><a href="https://the-factman.github.io/SudokuGame/">사이트 열기 ↗</a></td>
+<td width="423" valign="top"><a href="https://github.com/The-FactMan/nemo-nemo"><img src="assets/note-nemo.png" width="56" alt=""></a><br>"이 그림 뭐지?"<br><b><a href="https://github.com/The-FactMan/nemo-nemo">네모네모로직</a></b><br>숫자를 단서로 칸을 칠해 그림을 완성하는 퍼즐 60개<br><code>HTML</code> <code>CSS</code> <code>JavaScript</code><br><a href="https://the-factman.github.io/nemo-nemo/">사이트 열기 ↗</a></td>
 </tr>
 <tr>
 <td width="423" valign="top"><a href="https://gurumi.io.kr/"><img src="assets/note-photo.png" width="56" alt=""></a><br>"구름이 보고 싶다"<br><b><a href="https://gurumi.io.kr/">구름이 기록</a></b><br>무지개다리를 건넌 구름이의 사진과 영상을 모아 둔 일기 사이트<br><code>React</code> <code>Vite</code> <code>Tailwind&nbsp;CSS</code></td>
