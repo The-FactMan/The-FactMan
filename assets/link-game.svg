@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="28" viewBox="0 0 88 28">
+<style>
+rect { fill:#354f69 } text { fill:#ffffff }
+@media (prefers-color-scheme:dark) { rect { fill:#385976 } text { fill:#f4f9ff } }
+</style>
+<rect width="88" height="28" rx="6"/>
+<text x="50%" y="19" text-anchor="middle" font-family="Segoe UI,Apple SD Gothic Neo,Malgun Gothic,sans-serif" font-weight="600" font-size="13">게임 ↗</text>
+</svg>
