@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 930 232" width="930" height="232">
+<style>
+text {font-family:"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif;fill:#151820}
+.accent {fill:#3735b7}
+.line {stroke:#b7bfd5}
+.ink {stroke:#3535ba}
+.tint {fill:#edefff}
+@media (prefers-color-scheme:dark) {
+ text {fill:#edf1fa}
+ .accent {fill:#adb3ff}
+ .line {stroke:#47526b}
+ .ink {stroke:#adb3ff}
+ .tint {fill:#1b2140}
+}
+</style>
+<rect x="1" y="2" width="298" height="227" rx="8" class="line" fill="none"/>
+<text x="18" y="42" font-size="26" font-weight="700" class="accent">화면</text>
+<text x="18" y="80" font-size="23" font-weight="400" class="">React</text>
+<text x="18" y="112" font-size="23" font-weight="400" class="">JavaScript</text>
+<text x="18" y="144" font-size="23" font-weight="400" class="">TypeScript</text>
+<text x="18" y="176" font-size="23" font-weight="400" class="">Tailwind CSS</text>
+<rect x="316" y="2" width="298" height="227" rx="8" class="line" fill="none"/>
+<text x="333" y="42" font-size="26" font-weight="700" class="accent">서버</text>
+<text x="333" y="80" font-size="23" font-weight="400" class="">Java</text>
+<text x="333" y="112" font-size="23" font-weight="400" class="">Spring Boot</text>
+<text x="333" y="144" font-size="23" font-weight="400" class="">Node.js</text>
+<text x="333" y="176" font-size="23" font-weight="400" class="">Express</text>
+<text x="333" y="208" font-size="23" font-weight="400" class="">Python</text>
+<rect x="631" y="2" width="298" height="227" rx="8" class="line" fill="none"/>
+<text x="648" y="42" font-size="26" font-weight="700" class="accent">DB</text>
+<text x="648" y="80" font-size="23" font-weight="400" class="">MySQL</text>
+<text x="648" y="112" font-size="23" font-weight="400" class="">MariaDB</text>
+<text x="648" y="144" font-size="23" font-weight="400" class="">Oracle</text>
+<text x="648" y="176" font-size="23" font-weight="400" class="">PostgreSQL</text>
+<text x="648" y="208" font-size="23" font-weight="400" class="">MongoDB</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 86" width="460" height="86">
+<style>
+text {font-family:"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif;fill:#151820}
+.accent {fill:#3735b7}
+.line {stroke:#b7bfd5}
+.ink {stroke:#3535ba}
+.tint {fill:#edefff}
+@media (prefers-color-scheme:dark) {
+ text {fill:#edf1fa}
+ .accent {fill:#adb3ff}
+ .line {stroke:#47526b}
+ .ink {stroke:#adb3ff}
+ .tint {fill:#1b2140}
+}
+</style>
+<rect x="1" y="2" width="458" height="82" rx="8" class="line" fill="none"/>
+<g transform="translate(21 26)" fill="none" class="ink" stroke-width="2.3" stroke-linejoin="round"><path d="M0 4Q8 1 17 6Q25 1 34 4V30Q25 27 17 32Q8 27 0 30ZM17 6V32"/></g><path class="line" d="M76 21v44"/><text x="95" y="37" font-size="22" font-weight="700" class="">Banking Wiki</text>
+<text x="95" y="65" font-size="18" font-weight="400" class="">저축은행 업무 흐름과 용어 사전</text>
+</svg>
