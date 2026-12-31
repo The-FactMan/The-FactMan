@@ -1,20 +1,18 @@
-## 김기정　`The-FactMan`
-
-이거 있으면 좋겠는데? 그래서 만듭니다.
+![김기정 · The-FactMan — 이거 있으면 좋겠는데? 그래서 만듭니다.](assets/O.svg)
 
 [포트폴리오](https://the-factman.github.io/kkj-portfolio/) · [위젯 다운로드](https://github.com/The-FactMan/ai-usage-widget/releases/latest) · [위키 열기](https://banking-wiki.easy-finance.workers.dev)
 
----
-
 ### [AI Usage Widget](https://github.com/The-FactMan/ai-usage-widget)
 
-Windows 작업 표시줄 위 작은 창과 트레이에서 Claude와 Codex의 사용량을 함께 볼 수 있게 만들었습니다.
+Claude와 Codex 사용량을 한눈에 확인하려고 만든 Windows 위젯입니다.<br>
+작업 표시줄 위 작은 창과 트레이에서 두 서비스의 사용량을 보여 줍니다.
 
 `Python` `GitHub Actions` · macOS 버전은 시험판입니다.
 
 ### 다른 개인 프로젝트
 
-**[Key Manager](https://github.com/The-FactMan/KeyManager)**　라이선스 키를 누가 언제 배정받았는지 기록합니다.<br>
+**[Key Manager](https://github.com/The-FactMan/KeyManager)**　라이선스 키를 누가 언제 배정받았는지 기록합니다.
+
 **[Banking Wiki](https://github.com/The-FactMan/banking-wiki)**　저축은행 업무를 처음 접하는 개발자를 위해 업무 흐름과 용어를 정리합니다.
 
 <details>
@@ -46,18 +44,17 @@ Windows 작업 표시줄 위 작은 창과 트레이에서 Claude와 Codex의 �
 
 </details>
 
----
-
 ### 팀 프로젝트
 
-**[Clubing](https://github.com/The-FactMan/clubing-project)** · 취미 모임 플랫폼　`2024.08–09`<br>
-5명으로 구성된 팀에서 Socket.io로 **실시간 채팅**을 개발했습니다.
-
-**[BelleAnge](https://github.com/The-FactMan/Shop-Project)** · 반응형 쇼핑몰　`2024.03–05`<br>
-6명이 함께 만든 쇼핑몰에서 **프로젝트 리더**를 맡았습니다.
+| 프로젝트 | 맡은 역할 | 기간 |
+| --- | --- | --- |
+| **[Clubing](https://github.com/The-FactMan/clubing-project)** · 취미 모임 플랫폼 | 실시간 채팅 개발 · 5명 | 2024.08–09 |
+| **[BelleAnge](https://github.com/The-FactMan/Shop-Project)** · 반응형 쇼핑몰 | 프로젝트 리더 · 6명 | 2024.03–05 |
 
 ### 기술 스택
 
-- **화면**　React · JavaScript · TypeScript · Tailwind CSS
-- **서버**　Java · Spring Boot · Node.js · Express · Python
-- **DB**　MySQL · MariaDB · Oracle · PostgreSQL · MongoDB
+**화면**　`React` `JavaScript` `TypeScript` `Tailwind CSS`
+
+**서버**　`Java` `Spring Boot` `Node.js` `Express` `Python`
+
+**DB**　`MySQL` `MariaDB` `Oracle` `PostgreSQL` `MongoDB`
