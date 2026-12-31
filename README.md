@@ -50,10 +50,10 @@
 
 <table>
   <thead>
-    <tr><th width="187" align="left">프로젝트</th><th width="267" align="left">설&#8288;명</th><th width="227" align="center">&nbsp;담&#8288;당&nbsp;역&#8288;할&nbsp;</th><th width="165" align="left">기간</th></tr>
+    <tr><th width="250" align="left">프로젝트</th><th width="400" align="left">설&#8288;명</th><th width="196" align="left">담&#8288;당&nbsp;역&#8288;할</th></tr>
   </thead>
   <tbody>
-    <tr><td><b><a href="https://github.com/The-FactMan/clubing-project">Clubing</a></b></td><td>취미 모임 플랫폼</td><td align="center"><img src="assets/role-chat.svg" width="134" alt="실시간 채팅 개발"></td><td>2024.<wbr>08~09</td></tr>
-    <tr><td><b><a href="https://github.com/The-FactMan/Shop-Project">Belle<wbr>Ange</a></b></td><td>반응형 쇼핑몰</td><td align="center"><img src="assets/role-lead.svg" width="120" alt="프로젝트 리더"></td><td>2024.<wbr>03~05</td></tr>
+    <tr><td><b><a href="https://github.com/The-FactMan/clubing-project">Clubing</a></b></td><td>취미 모임 플랫폼<br><sub>2024.08~09</sub></td><td>실시간 채팅 개발</td></tr>
+    <tr><td><b><a href="https://github.com/The-FactMan/Shop-Project">BelleAnge</a></b></td><td>반응형 쇼핑몰<br><sub>2024.03~05</sub></td><td>프로젝트 리더</td></tr>
   </tbody>
 </table>
